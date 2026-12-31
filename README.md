@@ -109,7 +109,7 @@ Currently learning **Pandas, Power BI, and data visualization** while working to
 
 <div align="center">
 
-<img src="https://github-contributor-stats.vercel.app/api?username=Arsalan01-S&limit=5&theme=shadow_green&combine_all_yearly_contributions=true" />
+<img src="https://github-contributor-stats.vercel.app/api?username=adil-patel-18&limit=5&theme=shadow_green&combine_all_yearly_contributions=true" />
 
 </div>
 
