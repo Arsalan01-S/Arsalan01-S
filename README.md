@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm Adil Patel
+# 👋 Hi, I'm Arsalan Shaikh
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Aspiring+Data+Analyst+%F0%9F%93%8A;Future+Data+Scientist+%F0%9F%A4%96;Python+%7C+SQL+%7C+PostgreSQL+%7C+Excel;Learning+Pandas+%7C+Power+BI+%F0%9F%9A%80" />
 
@@ -19,20 +19,16 @@ Currently learning **Pandas, Power BI, and data visualization** while working to
 
 <div align="center">
 
-<a href="https://github.com/adil-patel-18" target="_blank">
+<a href="https://github.com/Arsalan01-S" target="_blank">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </a>
 
-<a href="https://www.linkedin.com/in/pateladil18/" target="_blank">
+<a href="https://www.linkedin.com/in/shaikh-arsalan-8b97b6433/" target="_blank">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a>
 
-<a href="https://www.instagram.com/adil_patel_18/" target="_blank">
+<a href="https://www.instagram.com/shk_arsalanxn147/" target="_blank">
 <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-</a>
-
-<a href="https://www.codechef.com/users/adil_patel_18" target="_blank">
-<img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef">
 </a>
 
 </div>
