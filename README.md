@@ -93,13 +93,13 @@ Currently learning **Pandas, Power BI, and data visualization** while working to
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.shion.dev/api?username=adil-patel-18&theme=swift&hide_border=false&include_all_commits=true&count_private=true" />
+<img width="49%" src="https://github-readme-stats.shion.dev/api?username=Arsalan01-S&theme=swift&hide_border=false&include_all_commits=true&count_private=true" />
 
-<img width="49%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=adil-patel-18&theme=swift&hide_border=false&include_all_commits=true&count_private=true&layout=compact" />
+<img width="49%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Arsalan01-S&theme=swift&hide_border=false&include_all_commits=true&count_private=true&layout=compact" />
 
 <br><br>
 
-<img width="70%" src="https://streak-stats.demolab.com/?user=adil-patel-18&theme=swift&hide_border=false" />
+<img width="70%" src="https://streak-stats.demolab.com/?user=Arsalan01-S&theme=swift&hide_border=false" />
 
 </div>
 
@@ -109,7 +109,7 @@ Currently learning **Pandas, Power BI, and data visualization** while working to
 
 <div align="center">
 
-<img src="https://github-contributor-stats.vercel.app/api?username=adil-patel-18&limit=5&theme=shadow_green&combine_all_yearly_contributions=true" />
+<img src="https://github-contributor-stats.vercel.app/api?username=Arsalan01-S&limit=5&theme=shadow_green&combine_all_yearly_contributions=true" />
 
 </div>
 
@@ -129,7 +129,7 @@ Currently learning **Pandas, Power BI, and data visualization** while working to
 
 ### 🚀 Always Learning • Always Building • Always Improving
 
-<img src="https://komarev.com/ghpvc/?username=adil-patel-18&icon=0&color=0&style=for-the-badge" alt="Profile Views">
+<img src="https://komarev.com/ghpvc/?username=Arsalan01-S&icon=0&color=0&style=for-the-badge" alt="Profile Views">
 
 <br><br>
 
